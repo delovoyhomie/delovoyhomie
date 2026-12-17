@@ -1,4 +1,4 @@
 
 
-### [Telegram](https://t.me/delovoyslava) 
+### Developer Relations | ex-TON Foundation 
  
